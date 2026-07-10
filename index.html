@@ -7,7 +7,7 @@
   <title>GovCon Lab | Launching Soon</title>
   <meta name="description" content="GovCon Lab is almost here — a membership community and toolkit for government contracting, built by iCrestiQ. Be first to know when we launch." />
   <link rel="canonical" href="https://www.govconlab.com/" />
-  <meta name="theme-color" content="#1B2A4A" />
+  <meta name="theme-color" content="#F1EADA" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -27,7 +27,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Structured data: helps AI/search engines understand this is an organization's pre-launch page -->
   <script type="application/ld+json">
@@ -50,29 +50,27 @@
 
   <style>
     :root {
-      --navy: #1B2A4A;
-      --navy-dark: #14203A;
-      --gold: #C9A84C;
-      --gold-dim: #B08F3A;
+      --parchment: #F1EADA;
+      --brass-light: #A9803D;
+      --brass-dark: #8A6829;
+      --pine: #33473C;
+      --ink: #29231B;
+      --taupe: #58503F;
       --white: #FFFFFF;
-      --text-muted: #6B7280;
-      --border: #E5E7EB;
-      --surface: #F7F8FA;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: 'Inter', -apple-system, sans-serif;
-      color: var(--navy);
-      background: var(--white);
+      font-family: 'Public Sans', -apple-system, sans-serif;
+      color: var(--ink);
+      background: var(--parchment);
       line-height: 1.6;
     }
     h1, h2, h3, .brand {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: 'Fraunces', serif;
     }
     .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
-    /* Header */
     header {
       display: flex;
       align-items: center;
@@ -83,46 +81,45 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 1.125rem;
-      color: var(--navy);
+      color: var(--ink);
     }
-    .brand span { color: var(--text-muted); font-weight: 400; font-size: 0.9375rem; }
+    .brand span { color: var(--taupe); font-weight: 400; font-family: 'Public Sans', sans-serif; font-size: 0.9375rem; }
     .status-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       padding: 6px 14px;
       border-radius: 100px;
-      background: rgba(201,168,76,0.12);
-      border: 1px solid rgba(201,168,76,0.3);
-      color: var(--gold-dim);
-      font-size: 0.8125rem;
-      font-weight: 600;
+      background: rgba(169,128,61,0.15);
+      border: 1px solid rgba(169,128,61,0.35);
+      color: var(--brass-dark);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 500;
     }
     .status-dot {
       width: 7px; height: 7px; border-radius: 50%;
-      background: var(--gold);
+      background: var(--brass-light);
       animation: pulse 2s infinite;
     }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
 
-    /* Hero */
     .hero { text-align: center; padding: 64px 0 48px; }
     .hero h1 {
       font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 700;
+      font-weight: 600;
       margin: 0 0 20px;
-      color: var(--navy);
+      color: var(--ink);
     }
     .hero p {
       font-size: 1.125rem;
-      color: var(--text-muted);
+      color: var(--taupe);
       max-width: 620px;
       margin: 0 auto 36px;
     }
 
-    /* Email form */
     .signup-form {
       display: flex;
       gap: 10px;
@@ -134,31 +131,33 @@
       flex: 1;
       min-width: 220px;
       padding: 14px 18px;
-      border: 1.5px solid var(--border);
+      border: 1.5px solid rgba(88,80,63,0.25);
       border-radius: 10px;
       font-size: 1rem;
       font-family: inherit;
+      background: var(--white);
+      color: var(--ink);
     }
     .signup-form input[type="email"]:focus {
       outline: none;
-      border-color: var(--navy);
+      border-color: var(--brass-dark);
     }
     .signup-form button {
       padding: 14px 28px;
-      background: var(--navy);
-      color: white;
+      background: var(--pine);
+      color: var(--parchment);
       border: none;
       border-radius: 10px;
       font-size: 1rem;
       font-weight: 600;
       cursor: pointer;
-      font-family: inherit;
+      font-family: 'Public Sans', sans-serif;
       transition: background 0.15s;
     }
-    .signup-form button:hover { background: var(--navy-dark); }
+    .signup-form button:hover { background: #26362D; }
     .signup-form button:disabled { opacity: 0.6; cursor: default; }
 
-    .form-note { font-size: 0.8125rem; color: var(--text-muted); text-align: center; }
+    .form-note { font-size: 0.8125rem; color: var(--taupe); text-align: center; }
     .form-message {
       max-width: 440px;
       margin: 0 auto 14px;
@@ -168,21 +167,21 @@
       text-align: center;
       display: none;
     }
-    .form-message.success { display: block; background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
-    .form-message.error { display: block; background: #FEF2F2; color: #991B1B; border: 1px solid #FECACA; }
+    .form-message.success { display: block; background: rgba(51,71,60,0.1); color: var(--pine); border: 1px solid rgba(51,71,60,0.25); }
+    .form-message.error { display: block; background: #FBEAEA; color: #8B3A3A; border: 1px solid #E8C6C6; }
 
-    /* What's coming */
     .section-label {
       text-align: center;
-      color: var(--gold-dim);
-      font-size: 0.8125rem;
-      font-weight: 700;
+      color: var(--brass-dark);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 500;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       margin-bottom: 12px;
     }
-    .section-title { text-align: center; font-size: 1.75rem; margin: 0 0 8px; }
-    .section-sub { text-align: center; color: var(--text-muted); margin: 0 0 40px; }
+    .section-title { text-align: center; font-size: 1.75rem; margin: 0 0 8px; font-weight: 600; }
+    .section-sub { text-align: center; color: var(--taupe); margin: 0 0 40px; }
 
     .cards {
       display: grid;
@@ -191,47 +190,47 @@
       margin-bottom: 64px;
     }
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--white);
+      border: 1px solid rgba(88,80,63,0.15);
       border-radius: 14px;
       padding: 28px 24px;
     }
     .card-tag {
       display: inline-block;
+      font-family: 'IBM Plex Mono', monospace;
       font-size: 0.6875rem;
-      font-weight: 700;
+      font-weight: 500;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: var(--gold-dim);
-      background: rgba(201,168,76,0.12);
+      color: var(--brass-dark);
+      background: rgba(169,128,61,0.12);
       padding: 3px 10px;
       border-radius: 100px;
       margin-bottom: 14px;
     }
-    .card h3 { font-size: 1.0625rem; margin: 0 0 8px; }
-    .card p { font-size: 0.9375rem; color: var(--text-muted); margin: 0; }
+    .card h3 { font-size: 1.0625rem; margin: 0 0 8px; font-weight: 600; }
+    .card p { font-size: 0.9375rem; color: var(--taupe); margin: 0; }
 
-    /* Quote */
     .quote {
       text-align: center;
+      font-family: 'Fraunces', serif;
       font-size: 1.25rem;
       font-style: italic;
-      color: var(--navy);
+      color: var(--pine);
       max-width: 620px;
       margin: 0 auto 64px;
       padding: 32px 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
+      border-top: 1px solid rgba(88,80,63,0.2);
+      border-bottom: 1px solid rgba(88,80,63,0.2);
     }
 
-    /* Footer */
     footer {
       text-align: center;
       padding: 32px 0 48px;
-      color: var(--text-muted);
+      color: var(--taupe);
       font-size: 0.875rem;
     }
-    footer a { color: var(--navy); text-decoration: none; }
+    footer a { color: var(--pine); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
 
     @media (max-width: 640px) {
